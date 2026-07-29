@@ -2,6 +2,10 @@
 
 Projeto desenvolvido com o objetivo de **replicar e personalizar** um layout do canal [Online Tutorials](https://www.youtube.com/@OnlineTutorialsYT), focado no aprendizado prático de desenvolvimento front-end, estilização CSS avançada e boas práticas.
 
+nome: Create Responsive Admin Dashboard using Html CSS & Javascript | Simple Dashboard Template Design
+link:https://www.youtube.com/watch?v=nUUsUAPEjFc 
+     https://www.youtube.com/watch?v=q3zc1ph5fvg
+
 ---
 
 ## 🚀 Sobre o Projeto
